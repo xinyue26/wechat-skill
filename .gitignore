@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+wechat_downloads/
+wechat_summaries/
+wechat_outputs/
+修改日志/
+*.log
