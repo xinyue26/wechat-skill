@@ -1,0 +1,87 @@
+{
+  "title": "WeChat Skill 离线演示",
+  "self_name": "我",
+  "messages": [
+    {
+      "id": "a1",
+      "sender": "示例联系人",
+      "timestamp": "2026-01-01 09:00",
+      "type": "text",
+      "text": "这是完全虚构的示例。可以按发送人、日期、内容或附件名搜索。",
+      "attachments": []
+    },
+    {
+      "id": "a2",
+      "sender": "我",
+      "timestamp": "2026-01-01 09:01",
+      "type": "file",
+      "text": "演示文件可在移动HTML后继续保存。",
+      "attachments": [
+        {
+          "path": "demo-note.txt",
+          "name": "demo-note.txt"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "sender": "示例联系人",
+      "timestamp": "2026-01-01 09:02",
+      "type": "voice",
+      "text": "语音演示",
+      "transcript": "这段文字是人工编写的样例，用来展示已有转写结果的排版，不是真实语音识别结果。",
+      "attachments": []
+    },
+    {
+      "id": "a4",
+      "sender": "示例联系人",
+      "timestamp": "2026-01-01 09:03",
+      "type": "forward",
+      "text": "示例甲和示例乙的聊天记录",
+      "forward_title": "示例甲和示例乙的聊天记录",
+      "children": [
+        {
+          "id": "b1",
+          "sender": "示例甲",
+          "timestamp": "2025-12-01 10:00",
+          "type": "text",
+          "text": "内部原始时间保留，与外层转发时间分别显示。",
+          "attachments": []
+        },
+        {
+          "id": "b2",
+          "sender": "示例乙",
+          "timestamp": "2025-12-01 10:01",
+          "type": "forward",
+          "text": "第二层示例记录",
+          "children": [
+            {
+              "id": "c1",
+              "sender": "示例丙",
+              "timestamp": "2025-11-30 08:00",
+              "type": "file",
+              "text": "嵌套附件测试",
+              "attachments": [
+                {
+                  "path": "demo-note.txt",
+                  "name": "demo-note.txt"
+                }
+              ]
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "b3",
+          "sender": "示例甲",
+          "timestamp": "2025-12-01 10:02",
+          "type": "voice_placeholder",
+          "text": "[语音] 8\"",
+          "unavailable": "这里只是虚构的时长占位符，没有音频或识别结果。",
+          "attachments": []
+        }
+      ],
+      "attachments": []
+    }
+  ]
+}
